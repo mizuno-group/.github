@@ -1,4 +1,4 @@
-[![Mizuno Group — Decoding the Latent Patterns of Life](../images/mizuno-group.png)](https://www.mizuno-group.com/en/)
+[![Mizuno Group — Decoding the Latent Patterns of Life](https://raw.githubusercontent.com/mizuno-group/.github/main/images/mizuno-group.png)](https://www.mizuno-group.com/en/)
 
 ## Pattern Recognition for the Life Sciences
 
