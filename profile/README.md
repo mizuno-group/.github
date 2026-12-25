@@ -42,10 +42,10 @@ We study how chemical compounds perturb living systems and how cells, tissues an
 
 **Alumni** (academic year of graduation)
 
-- [Iori Azuma (2025)](https://github.com/groovy-phazuma)
-- [Shumpei Nemoto (2024)](https://github.com/Nemoto-S)
-- [Katsuhisa Morita (2023)](https://github.com/KatsuhisaMorita)
 - [Shotaro Maedera (2022)](https://github.com/ShotaroMaedera)
+- [Katsuhisa Morita (2023)](https://github.com/KatsuhisaMorita)
+- [Shumpei Nemoto (2024)](https://github.com/Nemoto-S)
+- [Iori Azuma (2025)](https://github.com/groovy-phazuma)
 
 </details>
 
