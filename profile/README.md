@@ -17,9 +17,36 @@ We study how chemical compounds perturb living systems and how cells, tissues an
 
 ### Selected studies
 
-- **Selecting reference compounds for toxicity assays** · Ohto et al. (2026)<br>
-  [Journal of Cheminformatics](https://doi.org/10.1186/s13321-026-01370-8) · [Analysis notebooks](https://github.com/mizuno-group/multi-objective-optimization/tree/main/notebook/experiment)
-- **Tracking cholestatic liver injury over time** · Iwasaka et al. (2026)<br>
-  [Toxicological Sciences](https://doi.org/10.1093/toxsci/kfag142) · [Figure notebook](https://github.com/mizuno-group/mda-drinking-water-model/blob/main/notebooks/main_fig.ipynb) · [Data](https://github.com/mizuno-group/mda-drinking-water-model/tree/main/data)
+- **Can a model exploit how a molecule is written?** Kikuchi et al. tested whether changing the SMILES notation for the same molecule can change a model’s predictions.<br>
+  [smiles-notation-inconsistency](https://github.com/mizuno-group/smiles-notation-inconsistency) · [Experiments](https://github.com/mizuno-group/smiles-notation-inconsistency/tree/main/experiments) · [arXiv preprint](https://arxiv.org/abs/2505.07139)
+- **Can we distinguish side effects from therapeutic effects?** Azuma et al. used bidirectional matrix factorization to predict drug effects while accounting for this distinction.<br>
+  [NRBdMF](https://github.com/mizuno-group/NRBdMF) · [Example notebooks](https://github.com/mizuno-group/NRBdMF/tree/main/Sample_Codes) · [Journal of Chemical Information and Modeling (2023)](https://doi.org/10.1021/acs.jcim.2c01210)
+
+<details>
+<summary>GitHub profiles of current members and alumni</summary>
+
+**Principal investigator** · [Tadahaya Mizuno](https://github.com/tadahayamiz)
+
+**Current students**
+
+- [Takumi Iwasaka](https://github.com/T-IWASAKA)
+- [Yasuhiro Yoshikai](https://github.com/yyoshikai)
+- [Tomoka Nakagawa](https://github.com/TomokaNAKAGAWA)
+- [Yohei Ohto](https://github.com/YoheiOhto)
+- [Yosuke Kikuchi](https://github.com/KikuchiY16)
+- [Mei Yoshikawa](https://github.com/DevWithKaiju)
+- [Zehao Li (Takuho Ri)](https://github.com/Lzh-Function)
+- [Ryuki Honzawa](https://github.com/Honzawa-Ryu)
+- [Eita Kito](https://github.com/E-KITO)
+- [Kai Shimizubata](https://github.com/fomalhaut16)
+
+**Alumni** (academic year of graduation)
+
+- [Iori Azuma (2025)](https://github.com/groovy-phazuma)
+- [Shumpei Nemoto (2024)](https://github.com/Nemoto-S)
+- [Katsuhisa Morita (2023)](https://github.com/KatsuhisaMorita)
+- [Shotaro Maedera (2022)](https://github.com/ShotaroMaedera)
+
+</details>
 
 [All repositories](https://github.com/orgs/mizuno-group/repositories) · Research archive [2025](https://github.com/mizuno-group/2025) · [2024](https://github.com/mizuno-group/2024) · [2023](https://github.com/mizuno-group/2023) · [2022](https://github.com/mizuno-group/2022)
