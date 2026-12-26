@@ -2,25 +2,38 @@
 
 ## Pattern Recognition for the Life Sciences
 
-At the University of Tokyo, we develop statistical and machine learning methods to uncover patterns in biological data and find new ways to understand biological phenomena.
+We are a research group at the University of Tokyo seeking to broaden our understanding of life through pattern recognition.
 
-We study how chemical compounds perturb living systems and how cells, tissues and whole organisms respond. Our work spans chemical structures, omics, pathology images and biomedical literature.
+The concepts we use to describe biological phenomena shape what we recognize and what we overlook. By uncovering patterns and relationships in data, we seek new ways to understand, describe, and predict biological phenomena.
 
 [Website](https://www.mizuno-group.com/en/) · [日本語](https://www.mizuno-group.com/) · [Publications](https://www.mizuno-group.com/en/publications/) · [Members](https://www.mizuno-group.com/en/members/) · [Hugging Face](https://huggingface.co/mizuno-group) · [Contact](https://www.mizuno-group.com/en/contact/)
 
-### Explore the research
+### Research perspectives
 
-- **Cheminformatics** · Trace how a chemical language model learns chirality from SMILES. [PanCORE analysis](https://github.com/mizuno-group/pan-core/tree/main/analysis)
-- **Omics** · Estimate cell type proportions from bulk gene expression. [GLDADec examples](https://github.com/mizuno-group/GLDADec/tree/main/examples)
-- **Pathology** · See which tissue patterns influence a whole-slide prediction. [ProtoGTX tutorials](https://github.com/mizuno-group/ProtoGTX/tree/main/example)
-- **Biomedical NLP** · Extract cell–cell relations from research papers. [Cell–Cell BERT code](https://github.com/mizuno-group/cell-cell-bert) · [Models](https://huggingface.co/collections/mizuno-group/cell-cell-bert)
+**What should we regard as the same phenomenon, and which differences matter?**
+
+This question guides our research across molecules, cells, tissues, and whole organisms. One of our central interests is how compounds act on living systems. We study the relationship between the perturbation a compound introduces and the biological response it elicits under particular conditions.
+
+- **Perturbations — How should we represent molecules?**<br>
+  We explore how to represent molecular structures and properties in ways that capture differences relevant to biological activity.
+
+- **Responses — How should we characterize biological states and their changes?**<br>
+  We study how cells and tissues respond to perturbations by examining gene expression, tissue morphology, and relationships among cells.
+
+Across these studies, we ask what our models recognize, what they miss, and whether the patterns they reveal are consistent with experimental observations and existing biological knowledge.
+
+[More about our research philosophy →](https://www.mizuno-group.com/en/about/)
 
 ### Selected studies
 
-- **Can a model exploit how a molecule is written?** Kikuchi et al. tested whether changing the SMILES notation for the same molecule can change a model’s predictions.<br>
-  [smiles-notation-inconsistency](https://github.com/mizuno-group/smiles-notation-inconsistency) · [Experiments](https://github.com/mizuno-group/smiles-notation-inconsistency/tree/main/experiments) · [arXiv preprint](https://arxiv.org/abs/2505.07139)
-- **Can we distinguish side effects from therapeutic effects?** Azuma et al. used bidirectional matrix factorization to predict drug effects while accounting for this distinction.<br>
-  [NRBdMF](https://github.com/mizuno-group/NRBdMF) · [Example notebooks](https://github.com/mizuno-group/NRBdMF/tree/main/Sample_Codes) · [Journal of Chemical Information and Modeling (2023)](https://doi.org/10.1021/acs.jcim.2c01210)
+| Research question | Resources |
+|---|---|
+| How do chemical language models learn to recognize molecular chirality? | [PanCORE](https://github.com/mizuno-group/pan-core) · [Analysis](https://github.com/mizuno-group/pan-core/tree/main/analysis) |
+| Can different SMILES strings for the same molecule change a model’s predictions? | [SMILES notation inconsistency](https://github.com/mizuno-group/smiles-notation-inconsistency) · [Experiments](https://github.com/mizuno-group/smiles-notation-inconsistency/tree/main/experiments) · [Preprint](https://arxiv.org/abs/2505.07139) |
+| How can we infer cell type proportions from bulk gene expression? | [GLDADec](https://github.com/mizuno-group/GLDADec) · [Examples](https://github.com/mizuno-group/GLDADec/tree/main/examples) · [Paper](https://doi.org/10.1093/bib/bbae315) |
+| Which tissue structures and spatial relationships shape a model’s predictions from pathology images? | [ProtoGTX](https://github.com/mizuno-group/ProtoGTX) · [Tutorials](https://github.com/mizuno-group/ProtoGTX/tree/main/example) |
+| How can we identify relationships between cells in the biomedical literature? | [Cell–Cell BERT](https://github.com/mizuno-group/cell-cell-bert) · [Models](https://huggingface.co/collections/mizuno-group/cell-cell-bert) |
+| How can we distinguish therapeutic effects from side effects when predicting drug action? | [NRBdMF](https://github.com/mizuno-group/NRBdMF) · [Notebooks](https://github.com/mizuno-group/NRBdMF/tree/main/Sample_Codes) · [Paper](https://doi.org/10.1021/acs.jcim.2c01210) |
 
 <details>
 <summary>GitHub profiles of current members and alumni</summary>
