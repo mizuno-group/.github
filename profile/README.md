@@ -6,7 +6,12 @@ We are a research group at the University of Tokyo seeking to broaden our unders
 
 The concepts we use to describe biological phenomena shape what we recognize and what we overlook. By uncovering patterns and relationships in data, we seek new ways to understand, describe, and predict biological phenomena.
 
-[Website](https://www.mizuno-group.com/en/) · [日本語](https://www.mizuno-group.com/) · [Publications](https://www.mizuno-group.com/en/publications/) · [Members](https://www.mizuno-group.com/en/members/) · [Hugging Face](https://huggingface.co/mizuno-group) · [Contact](https://www.mizuno-group.com/en/contact/)
+<a href="https://www.mizuno-group.com/en/"><img src="https://raw.githubusercontent.com/mizuno-group/.github/main/images/links/website.png" alt="Website" width="108" height="38"></a>
+<a href="https://www.mizuno-group.com/"><img src="https://raw.githubusercontent.com/mizuno-group/.github/main/images/links/ja.png" alt="日本語" width="97" height="38"></a>
+<a href="https://www.mizuno-group.com/en/publications/"><img src="https://raw.githubusercontent.com/mizuno-group/.github/main/images/links/publications.png" alt="Publications" width="138" height="38"></a>
+<a href="https://www.mizuno-group.com/en/members/"><img src="https://raw.githubusercontent.com/mizuno-group/.github/main/images/links/members.png" alt="Members" width="116" height="38"></a>
+<a href="https://huggingface.co/mizuno-group"><img src="https://raw.githubusercontent.com/mizuno-group/.github/main/images/links/hugging-face.png" alt="Hugging Face" width="148" height="38"></a>
+<a href="https://www.mizuno-group.com/en/contact/"><img src="https://raw.githubusercontent.com/mizuno-group/.github/main/images/links/contact.png" alt="Contact" width="107" height="38"></a>
 
 ### Research perspectives
 
@@ -28,12 +33,12 @@ Across these studies, we ask what our models recognize, what they miss, and whet
 
 | Research question | Resources |
 |---|---|
-| How do chemical language models learn to recognize molecular chirality? | [PanCORE](https://github.com/mizuno-group/pan-core) · [Analysis](https://github.com/mizuno-group/pan-core/tree/main/analysis) |
-| Can different SMILES strings for the same molecule change a model’s predictions? | [SMILES notation inconsistency](https://github.com/mizuno-group/smiles-notation-inconsistency) · [Experiments](https://github.com/mizuno-group/smiles-notation-inconsistency/tree/main/experiments) · [Preprint](https://arxiv.org/abs/2505.07139) |
-| How can we infer cell type proportions from bulk gene expression? | [GLDADec](https://github.com/mizuno-group/GLDADec) · [Examples](https://github.com/mizuno-group/GLDADec/tree/main/examples) · [Paper](https://doi.org/10.1093/bib/bbae315) |
-| Which tissue structures and spatial relationships shape a model’s predictions from pathology images? | [ProtoGTX](https://github.com/mizuno-group/ProtoGTX) · [Tutorials](https://github.com/mizuno-group/ProtoGTX/tree/main/example) |
-| How can we identify relationships between cells in the biomedical literature? | [Cell–Cell BERT](https://github.com/mizuno-group/cell-cell-bert) · [Models](https://huggingface.co/collections/mizuno-group/cell-cell-bert) |
-| How can we distinguish therapeutic effects from side effects when predicting drug action? | [NRBdMF](https://github.com/mizuno-group/NRBdMF) · [Notebooks](https://github.com/mizuno-group/NRBdMF/tree/main/Sample_Codes) · [Paper](https://doi.org/10.1021/acs.jcim.2c01210) |
+| How do chemical language models learn to recognize molecular chirality? | <img src="https://raw.githubusercontent.com/mizuno-group/.github/main/images/links/code.png" alt="" width="16" height="16" align="middle"> **[PanCORE](https://github.com/mizuno-group/pan-core)**<br>[Analysis](https://github.com/mizuno-group/pan-core/tree/main/analysis) |
+| Can different SMILES strings for the same molecule change a model’s predictions? | <img src="https://raw.githubusercontent.com/mizuno-group/.github/main/images/links/code.png" alt="" width="16" height="16" align="middle"> **[SMILES notation inconsistency](https://github.com/mizuno-group/smiles-notation-inconsistency)**<br>[Experiments](https://github.com/mizuno-group/smiles-notation-inconsistency/tree/main/experiments) · [Preprint](https://arxiv.org/abs/2505.07139) |
+| How can we infer cell type proportions from bulk gene expression? | <img src="https://raw.githubusercontent.com/mizuno-group/.github/main/images/links/code.png" alt="" width="16" height="16" align="middle"> **[GLDADec](https://github.com/mizuno-group/GLDADec)**<br>[Examples](https://github.com/mizuno-group/GLDADec/tree/main/examples) · [Paper](https://doi.org/10.1093/bib/bbae315) |
+| Which tissue structures and spatial relationships shape a model’s predictions from pathology images? | <img src="https://raw.githubusercontent.com/mizuno-group/.github/main/images/links/code.png" alt="" width="16" height="16" align="middle"> **[ProtoGTX](https://github.com/mizuno-group/ProtoGTX)**<br>[Tutorials](https://github.com/mizuno-group/ProtoGTX/tree/main/example) |
+| How can we identify relationships between cells in the biomedical literature? | <img src="https://raw.githubusercontent.com/mizuno-group/.github/main/images/links/code.png" alt="" width="16" height="16" align="middle"> **[Cell–Cell BERT](https://github.com/mizuno-group/cell-cell-bert)**<br>[Models](https://huggingface.co/collections/mizuno-group/cell-cell-bert) |
+| How can we distinguish therapeutic effects from side effects when predicting drug action? | <img src="https://raw.githubusercontent.com/mizuno-group/.github/main/images/links/code.png" alt="" width="16" height="16" align="middle"> **[NRBdMF](https://github.com/mizuno-group/NRBdMF)**<br>[Notebooks](https://github.com/mizuno-group/NRBdMF/tree/main/Sample_Codes) · [Paper](https://doi.org/10.1021/acs.jcim.2c01210) |
 
 <details>
 <summary>GitHub profiles of current members and alumni</summary>
